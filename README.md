@@ -19,7 +19,7 @@ older FFmpeg version is affected in any way.
 
 ## The failure it fixes
 
-Building the unpatched MakeMKV-OSS 2.1.1 against FFmpeg 9 (e.g. kali-rolling, libavcodec 63):
+Building the unpatched MakeMKV-OSS 2.1.1 against FFmpeg 9 (e.g. arch, kali-rolling, libavcodec 63):
 
 ```
 # make
@@ -63,7 +63,7 @@ From the MakeMKV-OSS 2.1.1 source tree root:
 patch -p1 < 0001-libffabi-use-avcodec_get_supported_config-for-FFmpeg-9.patch
 ```
 
-One file, no dependencies. This is a plain unified diff (not mail format): use `patch`, or, in a git checkout, `git apply 0001-libffabi-use-avcodec_get_supported_config-for-FFmpeg-9.patch`.
+One file, no dependencies. This is a plain unified diff (not mail format): use `patch`
 
 ## What it changes
 
@@ -95,4 +95,4 @@ This patch is offered under the same license (LGPL-2.1-or-later).
 
 ## Author
 
-[csingleplus](https://github.com/csingleplus) — FFmpeg/libavcodec developer; also works on [VobSub2SRT](https://github.com/ruediger/VobSub2SRT)
+[csingleplus](https://github.com/csingleplus)
