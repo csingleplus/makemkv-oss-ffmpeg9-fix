@@ -85,7 +85,7 @@ One file, no dependencies. This is a plain unified diff (not mail format): use `
 
 The same build failure has been discussed since August 2026 in the makemkv
 forum thread ["Build fails with FFmpeg 9.0"](https://forum.makemkv.com/forum/viewtopic.php?t=42238).
-This patch was posted there in December 2026; this repository is its permanent home.
+This patch was posted there in December 2026 at ["Fix for failure to build on Kali Linux/FFmpeg 9.0/libavcodec63](https://forum.makemkv.com/forum/viewtopic.php?t=43096), but for some reason I can't see the attachment. This repository is its permanent home.
 
 ## License
 
