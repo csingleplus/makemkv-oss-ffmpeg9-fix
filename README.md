@@ -3,6 +3,11 @@
 A minimal, version-guarded patch for `libffabi/src/ffabi.c` that fixes the
 build failure of MakeMKV-OSS 2.1.1 against FFmpeg 9.x (libavcodec 63 and later).
 
+- Note: Will be in the next MakeMKV-OSS release. This patch is only necessary for
+  FFmpeg 9.0/libavcodec63 builds with 2.1.1 or lower, though untested below 2.1.1
+
+## Diagnosis
+
 FFmpeg 9 removed the `AVCodec.ch_layouts`, `AVCodec.sample_fmts` and
 `AVCodec.supported_samplerates` fields (deprecated since FFmpeg 7.1); codec
 capabilities are now only reachable through `avcodec_get_supported_config()`.
@@ -19,7 +24,7 @@ older FFmpeg version is affected in any way.
 
 ## The failure it fixes
 
-Building the unpatched MakeMKV-OSS 2.1.1 against FFmpeg 9 (e.g. arch, kali-rolling, libavcodec 63):
+Building the unpatched MakeMKV-OSS 2.1.1 against FFmpeg 9 (e.g. Arch, Fedora 45, kali-rolling, a custom build using libavcodec 63):
 
 ```
 # make
